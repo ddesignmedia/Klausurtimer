@@ -64,3 +64,7 @@ Der **Klausurtimer** wurde speziell für Lehrkräfte entwickelt, um während Sch
 ## 📄 Lizenz
 
 Dieses Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert – freie Nutzung für Schulen, Lehrkräfte und Bildungszwecke.
+
+## Hinweis
+
+Dieses Projekt wurde mit Unterstützung von KI erstellt. Der Quellcode ist vollständig einsehbar; die Nutzung erfolgt auf eigene Verantwortung und ohne Gewährleistung im Rahmen der jeweiligen Lizenz.
